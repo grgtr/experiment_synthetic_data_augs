@@ -28,6 +28,8 @@ The goal was to test if synthetic variations, guided by the edges of original im
 | :--- | :--- | :--- | :--- |
 | **Baseline** | 100% Real | **100.0%** | **99.0%** |
 | **Synthetic Replacement** | 75% Real + 25% Synthetic | **91.0%** | **13.0%** |
+
+
 ![Validation](val_orig.png)
 ![Validation](val_synt.png)
 
